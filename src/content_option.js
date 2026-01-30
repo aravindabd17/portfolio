@@ -1,156 +1,195 @@
-const logotext = "JOHN";
+const logotext = "ARAVIND";
 const meta = {
-    title: "John Doe",
-    description: "I’m John Doe data scientist _ Full stack devloper,currently working in Berlin",
+    title: "Aravind Kumar",
+    description: "I’m Aravind Kumar, Senior Web Developer at Apto Media Solutions.",
 };
 
 const introdata = {
-    title: "I’m John Doe",
+    title: "I’m Aravind Kumar",
     animated: {
         first: "I love coding",
         second: "I code cool websites",
-        third: "I develop mobile apps",
+        third: "I develop web apps",
     },
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed at nisl euismod urna bibendum",
+    description: "I am a Senior Web Developer at Apto Media Solutions with strong experience in building scalable, high-performance web applications using modern technologies. I focus on clean code, performance, and user-friendly design.",
     your_img_url: "https://images.unsplash.com/photo-1514790193030-c89d266d5a9d",
 };
 
 const dataabout = {
-    title: "abit about my self",
-    aboutme: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent quis dolor id ligula semper elementum feugiat pretium nulla. Nunc non commodo dolor. Nunc mollis dignissim facilisis. Morbi ut magna ultricies.",
+    title: "Overview",
+    aboutme: "I’m Aravind Kumar, a Senior Web Developer at Apto Media Solutions. I specialize in building efficient, scalable web applications and enjoy learning new technologies to enhance my development skills.",
 };
 const worktimeline = [{
-        jobtitle: "Designer of week",
-        where: "YAdfi",
-        date: "2020",
+        jobtitle: "Senior Web Developer",
+        where: "Bangalore",
+        date: "2022 - till",
     },
     {
-        jobtitle: "Designer of week",
-        where: "Jamalya",
-        date: "2019",
+        jobtitle: "Web Developer",
+        where: "Chennai",
+        date: "2020 - 2022",
     },
     {
-        jobtitle: "Designer of week",
-        where: "ALquds",
-        date: "2019",
+        jobtitle: "Junior Web Developer",
+        where: "Chennai",
+        date: "2019 - 2020",
     },
 ];
 
 const skills = [{
-        name: "Python",
-        value: 90,
+        name: "React Js",
+        value: 70,
     },
     {
-        name: "Djano",
-        value: 85,
+        name: "Node JS",
+        value: 65,
     },
     {
         name: "Javascript",
         value: 80,
     },
     {
-        name: "React",
+        name: "MYSQL",
         value: 60,
     },
     {
-        name: "Jquery",
-        value: 85,
+        name: "PHP",
+        value: 75,
+    },
+    {
+        name: "HTML & CSS",
+        value: 75,
     },
 ];
 
 const services = [{
-        title: "UI & UX Design",
-        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed at nisl euismod urna bibendum sollicitudin.",
+        title: "MERN Stack Development",
+        description: "Building scalable and high-performance web applications using MongoDB, Express.js, React, and Node.js with clean architecture and modern best practices.",
     },
     {
-        title: "Mobile Apps",
-        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed at nisl euismod urna bibendum sollicitudin.",
+        title: "PHP & Laravel Development",
+        description: "Developing secure, robust, and maintainable web applications using PHP and Laravel, including REST APIs, authentication, and role-based access systems.",
     },
     {
-        title: "Wordpress Design",
-        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed at nisl euismod urna bibendum sollicitudin.",
+        title: "Wordpress Development",
+        description: "Creating custom WordPress websites, themes, and plugins with a focus on performance, SEO, and easy content management.",
     },
 ];
 
 const dataportfolio = [{
-        img: "https://picsum.photos/400/?grayscale",
-        description: "The wisdom of life consists in the elimination of non-essentials.",
-        link: "#",
+        img: "/images/portfolio/image1.png",
+        description: "A scalable e-commerce application developed with the MERN stack, featuring user authentication, product listing, cart management, order processing, and secure checkout.",
+        link: "https://github.com/aravindabd17/mern",
     },
     {
-        img: "https://picsum.photos/400/800/?grayscale",
+        img: "/images/portfolio/bms.png",
         description: "The wisdom of life consists in the elimination of non-essentials.",
-        link: "#",
+        link: "https://www.buymediaspace.com/",
     },
-    {
-        img: "https://picsum.photos/400/?grayscale",
+     {
+        img: "/images/portfolio/adbhuttales.png",
         description: "The wisdom of life consists in the elimination of non-essentials.",
-        link: "#",
+        link: "https://adbhuttales.com/",
     },
-    {
-        img: "https://picsum.photos/400/600/?grayscale",
+     {
+        img: "/images/portfolio/priyankagroup.png",
         description: "The wisdom of life consists in the elimination of non-essentials.",
-        link: "#",
+        link: "https://priyankagroup.in/",
     },
-    {
-        img: "https://picsum.photos/400/300/?grayscale",
+     {
+        img: "/images/portfolio/agroventure.png",
         description: "The wisdom of life consists in the elimination of non-essentials.",
-        link: "#",
+        link: "https://agroventure.in/",
     },
-    {
-        img: "https://picsum.photos/400/700/?grayscale",
+     {
+        img: "/images/portfolio/aptodigital.png",
         description: "The wisdom of life consists in the elimination of non-essentials.",
-        link: "#",
+        link: "https://www.apto.digital/",
     },
+     {
+        img: "/images/portfolio/sarwafood.png",
+        description: "The wisdom of life consists in the elimination of non-essentials.",
+        link: "https://sarwafood.com/",
+    },
+     {
+        img: "/images/portfolio/getplaced.png",
+        description: "The wisdom of life consists in the elimination of non-essentials.",
+        link: "https://www.getplaced.in/",
+    },
+     {
+        img: "/images/portfolio/printadmin.png",
+        description: "The wisdom of life consists in the elimination of non-essentials.",
+        link: "https://printadmin.buymediaspace.com/",
+    },
+    // {
+    //     img: "https://picsum.photos/400/?grayscale",
+    //     description: "The wisdom of life consists in the elimination of non-essentials.",
+    //     link: "#",
+    // },
+    // {
+    //     img: "https://picsum.photos/400/600/?grayscale",
+    //     description: "The wisdom of life consists in the elimination of non-essentials.",
+    //     link: "#",
+    // },
+    // {
+    //     img: "https://picsum.photos/400/300/?grayscale",
+    //     description: "The wisdom of life consists in the elimination of non-essentials.",
+    //     link: "#",
+    // },
+    // {
+    //     img: "https://picsum.photos/400/700/?grayscale",
+    //     description: "The wisdom of life consists in the elimination of non-essentials.",
+    //     link: "#",
+    // },
 
-    {
-        img: "https://picsum.photos/400/600/?grayscale",
-        description: "The wisdom of life consists in the elimination of non-essentials.",
-        link: "#",
-    },
-    {
-        img: "https://picsum.photos/400/300/?grayscale",
-        description: "The wisdom of life consists in the elimination of non-essentials.",
-        link: "#",
-    },
-    {
-        img: "https://picsum.photos/400/?grayscale",
-        description: "The wisdom of life consists in the elimination of non-essentials.",
-        link: "#",
-    },
-    {
-        img: "https://picsum.photos/400/550/?grayscale",
-        description: "The wisdom of life consists in the elimination of non-essentials.",
-        link: "#",
-    },
-    {
-        img: "https://picsum.photos/400/?grayscale",
-        description: "The wisdom of life consists in the elimination of non-essentials.",
-        link: "#",
-    },
-    {
-        img: "https://picsum.photos/400/700/?grayscale",
-        description: "The wisdom of life consists in the elimination of non-essentials.",
-        link: "#",
-    },
+    // {
+    //     img: "https://picsum.photos/400/600/?grayscale",
+    //     description: "The wisdom of life consists in the elimination of non-essentials.",
+    //     link: "#",
+    // },
+    // {
+    //     img: "https://picsum.photos/400/300/?grayscale",
+    //     description: "The wisdom of life consists in the elimination of non-essentials.",
+    //     link: "#",
+    // },
+    // {
+    //     img: "https://picsum.photos/400/?grayscale",
+    //     description: "The wisdom of life consists in the elimination of non-essentials.",
+    //     link: "#",
+    // },
+    // {
+    //     img: "https://picsum.photos/400/550/?grayscale",
+    //     description: "The wisdom of life consists in the elimination of non-essentials.",
+    //     link: "#",
+    // },
+    // {
+    //     img: "https://picsum.photos/400/?grayscale",
+    //     description: "The wisdom of life consists in the elimination of non-essentials.",
+    //     link: "#",
+    // },
+    // {
+    //     img: "https://picsum.photos/400/700/?grayscale",
+    //     description: "The wisdom of life consists in the elimination of non-essentials.",
+    //     link: "#",
+    // },
 ];
 
 const contactConfig = {
-    YOUR_EMAIL: "name@domain.com",
-    YOUR_FONE: "(555)123-4567",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi vehicula eu nunc et sollicitudin. Cras pulvinar, nisi at imperdiet pharetra. ",
+    YOUR_EMAIL: "aravindbr94@gmail.com",
+    YOUR_FONE: "+91 78926 93913",
+    description: "Senior Web Developer at Apto Media Solutions with hands-on experience in full-stack development, building secure, scalable, and high-quality web applications.",
     // creat an emailjs.com account 
     // check out this tutorial https://www.emailjs.com/docs/examples/reactjs/
     YOUR_SERVICE_ID: "service_id",
     YOUR_TEMPLATE_ID: "template_id",
-    YOUR_USER_ID: "user_id",
+    YOUR_USER_ID: "aravindbr94",
 };
 
 const socialprofils = {
-    github: "https://github.com",
+    github: "https://github.com/aravindbr94",
     facebook: "https://facebook.com",
-    linkedin: "https://linkedin.com",
-    twitter: "https://twitter.com",
+    linkedin: "https://www.linkedin.com/in/aravind-kumar-51248a131/",
+    instagram:"https://www.instagram.com/aravind_abd17/",
 };
 export {
     meta,
